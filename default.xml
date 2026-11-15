@@ -87,6 +87,9 @@
   <remove-project name="AOSPA/android_vendor_qcom-opensource_power" />
   <project path="vendor/qcom/opensource/power" name="android_vendor_qcom-opensource_power" remote="fru" />
 
+  <remove-project name="AOSPA/android_hardware_qcom_thermal" />
+  <project path="vendor/qcom/opensource/thermal-hal" name="android_hardware_qcom_thermal" remote="fru" />
+
   <remove-project name="platform/vendor/opensource/data-eth" />
   <project path="vendor/qcom/opensource/data-eth" name="android_vendor_qcom_opensource_data-eth" remote="fru" revision="main">
     <linkfile dest="vendor/qcom/defs/board-defs/vendor/dataeth_dlkm_vendor_board.mk" src="dataeth_dlkm_vendor_board.mk" />
