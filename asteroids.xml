@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <!-- sm8650 audio/display HALs (upstream AOSPA calcite-8650 + required device fixes) -->
+  <project path="hardware/qcom/audio" name="AOSPA/android_hardware_qcom_audio" remote="github" revision="calcite-8650" />
+  <project path="vendor/qcom/opensource/agm" name="AOSPA/android_vendor_qcom_opensource_agm" remote="github" revision="calcite-8650" />
+  <project path="vendor/qcom/opensource/audioreach-graphservices" name="AOSPA/android_vendor_qcom_opensource_audioreach-graphservices" remote="github" revision="calcite-8650" />
+  <project path="vendor/qcom/opensource/arpal-lx" name="android_vendor_qcom_opensource_arpal-lx" remote="fru" revision="calcite-8650" />
+  <project path="vendor/qcom/opensource/audio-hal/st-hal-ar" name="AOSPA/android_vendor_qcom_opensource_audio-hal_st-hal-ar" remote="github" revision="calcite-8650" />
+  <project path="hardware/qcom/display" name="android_hardware_qcom_display" remote="fru" revision="calcite-8650" />
+  <project path="hardware/qcom/gps" name="AOSPA/android_hardware_qcom_gps" remote="aospa" revision="calcite-8650" />
+
+  <!-- Device bring-up: asteroids (nothing) -->
+  <project path="device/nothing/asteroids" name="android_device_nothing_asteroids" remote="fru" revision="calcite-6.1" />
+  <project path="vendor/nothing/asteroids" name="proprietary_vendor_nothing_asteroids" remote="fru" revision="calcite-6.1" />
+  <project path="hardware/nothing" name="android_hardware_nothing" remote="fru" revision="calcite-6.1" />
+  <project path="kernel/nothing/sm7635" name="android_kernel_nothing_sm7635" remote="fru" revision="calcite-6.1" />
+  <project path="kernel/nothing/sm7635-modules" name="android_kernel_nothing_sm7635-modules" remote="fru" revision="calcite-6.1" />
+  <project path="kernel/nothing/sm7635-devicetrees" name="android_kernel_nothing_sm7635-devicetrees" remote="fru" revision="calcite-6.1" />
+  <project path="vendor/nothing/camera" name="fuzailmansuri/vendor_nothing_camera" remote="github" revision="main" />
+  <project path="hardware/dolby" name="fuzailmansuri/hardware_dolby" remote="github" revision="yaap" />
+
+</manifest>
