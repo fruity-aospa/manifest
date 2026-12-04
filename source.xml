@@ -10,7 +10,7 @@
 
   <!-- Local framework, power, CLO 12500 and build fixes -->
   <remove-project name="AOSPA/android_build" />
-  <project path="build/make" name="android_build" remote="fru">
+  <project path="build/make" name="android_build" remote="fru" revision="calcite-13000">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
     <linkfile src="core" dest="build/core" />
@@ -20,37 +20,37 @@
   </project>
 
   <remove-project name="AOSPA/android_build_soong" />
-  <project path="build/soong" name="android_build_soong" remote="fru">
+  <project path="build/soong" name="android_build_soong" remote="fru" revision="calcite-13000">
     <linkfile src="root.bp" dest="Android.bp" />
     <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
   </project>
 
   <remove-project name="platform/art" />
-  <project path="art" name="android_art" remote="fru" />
+  <project path="art" name="platform/art" remote="clo-la" revision="3f6ff65191185e1bad6ac52d3072009e2e31212c" />
 
   <remove-project name="AOSPA/android_bionic" />
-  <project path="bionic" name="android_bionic" remote="fru" />
+  <project path="bionic" name="android_bionic" remote="fru" revision="calcite-13000" />
 
   <remove-project name="AOSPA/android_frameworks_av" />
-  <project path="frameworks/av" name="android_frameworks_av" remote="fru" />
+  <project path="frameworks/av" name="android_frameworks_av" remote="fru" revision="calcite-13000" />
 
   <remove-project name="AOSPA/android_frameworks_base" />
-  <project path="frameworks/base" name="android_frameworks_base" remote="fru" />
+  <project path="frameworks/base" name="android_frameworks_base" remote="fru" revision="calcite-13000" />
 
   <remove-project name="AOSPA/android_frameworks_native" />
-  <project path="frameworks/native" name="android_frameworks_native" remote="fru" />
+  <project path="frameworks/native" name="android_frameworks_native" remote="fru" revision="calcite-13000" />
 
   <remove-project name="AOSPA/android_hardware_interfaces" />
   <project path="hardware/interfaces" name="android_hardware_interfaces" remote="fru" />
 
   <remove-project name="AOSPA/android_packages_modules_Bluetooth" />
-  <project path="packages/modules/Bluetooth" name="android_packages_modules_Bluetooth" remote="fru" revision="calcite" />
+  <project path="packages/modules/Bluetooth" name="android_packages_modules_Bluetooth" remote="fru" revision="calcite-13000" />
 
   <remove-project name="AOSPA/android_packages_modules_Connectivity" />
   <project path="packages/modules/Connectivity" name="android_packages_modules_Connectivity" remote="fru" />
 
   <remove-project name="AOSPA/android_packages_services_Telecomm" />
-  <project path="packages/services/Telecomm" name="android_packages_services_Telecomm" remote="fru" revision="calcite" />
+  <project path="packages/services/Telecomm" name="android_packages_services_Telecomm" remote="fru" revision="calcite-13000" />
 
   <remove-project name="AOSPA/android_system_core" />
   <project path="system/core" name="android_system_core" remote="fru" revision="calcite" />
@@ -71,7 +71,7 @@
   <project path="vendor/qcom/opensource/commonsys/bluetooth" name="android_vendor_qcom-opensource_bluetooth-commonsys" remote="fru" />
 
   <remove-project name="AOSPA/android_vendor_qcom-opensource_power" />
-  <project path="vendor/qcom/opensource/power" name="android_vendor_qcom-opensource_power" remote="fru" />
+  <project path="vendor/qcom/opensource/power" name="android_vendor_qcom-opensource_power" remote="fru" revision="calcite-13000" />
 
   <remove-project name="AOSPA/android_hardware_qcom_thermal" />
   <project path="vendor/qcom/opensource/thermal-hal" name="android_hardware_qcom_thermal" remote="fru" />
@@ -92,25 +92,25 @@
   </project>
 
   <remove-project name="AOSPA/android_vendor_aospa" />
-  <project path="vendor/aospa" name="android_vendor_aospa" remote="fru" >
+  <project path="vendor/aospa" name="android_vendor_aospa" remote="fru" revision="calcite-13000">
     <linkfile src="build.sh" dest="rom-build.sh" />
   </project>
 
   <!-- Apps -->
   <remove-project name="AOSPA/android_packages_apps_Launcher3" />
-  <project path="packages/apps/Launcher3" name="android_packages_apps_Launcher3" remote="fru" revision="calcite-6.1" />
+  <project path="packages/apps/Launcher3" name="android_packages_apps_Launcher3" remote="fru" revision="calcite-13000" />
 
   <remove-project name="AOSPA/android_packages_apps_ParanoidSettings" />
-  <project path="packages/apps/ParanoidSettings" name="android_packages_apps_ParanoidSettings" remote="fru" revision="calcite" />
+  <project path="packages/apps/ParanoidSettings" name="AOSPA/android_packages_apps_ParanoidSettings" remote="aospa" revision="fde67cc7164e896cf93ecde221dc03f0f3aba81a" />
 
   <remove-project name="AOSPA/android_packages_apps_Settings" />
-  <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="fru" revision="calcite" />
+  <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="fru" revision="calcite-13000" />
 
   <remove-project name="AOSPA/android_packages_apps_ThemePicker" />
-  <project path="packages/apps/ThemePicker" name="android_packages_apps_ThemePicker" remote="fru" revision="calcite" />
+  <project path="packages/apps/ThemePicker" name="AOSPA/android_packages_apps_ThemePicker" remote="aospa" revision="d46b7a5810e96971a831b894ec11447a2fdadd02" />
 
   <remove-project name="AOSPA/android_packages_apps_WallpaperPicker2" />
-  <project path="packages/apps/WallpaperPicker2" name="android_packages_apps_WallpaperPicker2" remote="fru" revision="calcite" />
+  <project path="packages/apps/WallpaperPicker2" name="AOSPA/android_packages_apps_WallpaperPicker2" remote="aospa" revision="88a1b6b858564ab7c9d4d86c63cc5e856ee72d67" />
 
   <project path="packages/services/OmniJaws" name="android_packages_services_OmniJaws" remote="fru" revision="calcite" />
 

@@ -11,13 +11,13 @@
   <project path="hardware/qcom/gps" name="AOSPA/android_hardware_qcom_gps" remote="aospa" revision="calcite-8650" />
 
   <!-- Device bring-up: asteroids (nothing) -->
-  <project path="device/nothing/asteroids" name="android_device_nothing_asteroids" remote="fru" revision="calcite-6.1" />
-  <project path="vendor/nothing/asteroids" name="proprietary_vendor_nothing_asteroids" remote="fru" revision="calcite-6.1" />
-  <project path="hardware/nothing" name="android_hardware_nothing" remote="fru" revision="calcite-6.1" />
-  <project path="kernel/nothing/sm7635" name="android_kernel_nothing_sm7635" remote="fru" revision="calcite-6.1" />
-  <project path="kernel/nothing/sm7635-modules" name="android_kernel_nothing_sm7635-modules" remote="fru" revision="calcite-6.1" />
+  <project path="device/nothing/asteroids" name="android_device_nothing_asteroids" remote="fru" revision="calcite-13000" />
+  <project path="vendor/nothing/asteroids" name="proprietary_vendor_nothing_asteroids" remote="fru" revision="calcite-13000" />
+  <project path="hardware/nothing" name="android_hardware_nothing" remote="fru" revision="calcite-13000" />
+  <project path="kernel/nothing/sm7635" name="android_kernel_nothing_sm7635" remote="fru" revision="calcite-13000" />
+  <project path="kernel/nothing/sm7635-modules" name="android_kernel_nothing_sm7635-modules" remote="fru" revision="calcite-13000" />
   <project path="kernel/nothing/sm7635-devicetrees" name="android_kernel_nothing_sm7635-devicetrees" remote="fru" revision="calcite-6.1" />
-  <project path="vendor/nothing/camera" name="fuzailmansuri/vendor_nothing_camera" remote="github" revision="main" />
+  <project path="vendor/nothing/camera" name="fuzailmansuri/vendor_nothing_camera" remote="github" revision="calcite-13000" />
   <project path="hardware/dolby" name="fuzailmansuri/hardware_dolby" remote="github" revision="yaap" />
 
 </manifest>

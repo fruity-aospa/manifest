@@ -79,7 +79,7 @@
   <project remote="clo-la" name="platform/vendor/qcom-opensource/healthd-ext" path="vendor/qcom/opensource/healthd-ext" revision="a1818e3568bdedcfc8d26ad2f65ddb900380db4b" upstream="refs/heads/android-core.lnx.15.0.r1-rel">
     <linkfile dest="vendor/qcom/defs/product-defs/vendor/health_product.mk" src="health-vendor-product.mk" />
   </project>
-  <project remote="clo-la" name="platform/vendor/qcom-opensource/lights" path="vendor/qcom/opensource/lights" revision="3e265b787c38784b79fe0b8f328e5ee442dbf611" upstream="refs/heads/core-technologies.lnx.15.0.r2-rel">
+  <project remote="fru" name="android_vendor_qcom-opensource_lights" path="vendor/qcom/opensource/lights" revision="calcite-13000">
     <linkfile dest="vendor/qcom/defs/product-defs/vendor/lights_product.mk" src="lights-vendor-product.mk" />
   </project>
   <project remote="clo-la" name="platform/vendor/qcom-opensource/location" path="vendor/qcom/opensource/location" revision="1943d595996c58d1bf8f329bf720a2f980a34b1d" upstream="refs/heads/location.lnx.10.0.r1-rel">
