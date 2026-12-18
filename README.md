@@ -6,7 +6,7 @@ and ROM forks without a separate local manifest.
 
 ## Sync
 
-    repo init -u https://github.com/fruity-aospa/manifest.git -b calcite-6.1
+    repo init -u https://github.com/fruity-aospa/manifest.git -b calcite
     repo sync
 
 ## Notes
@@ -21,9 +21,9 @@ and ROM forks without a separate local manifest.
 - Do not add standalone local manifests that duplicate `source.xml` or
   `asteroids.xml`.
 
-## calcite-6.1
+## calcite
 
 - Device, blobs, `hardware/nothing`, `Launcher3`, and the sm7635 kernel
-  family track `calcite-6.1` (kernel 6.1 stack on C5.0 blobs).
+  family track `calcite` (kernel 6.1 stack on C5.0 blobs).
 - Nothing Camera (`vendor/nothing/camera`) tracks `main` (git-lfs).
 - Launcher3 carries QuickSpace (off by default).
