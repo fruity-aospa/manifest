@@ -18,6 +18,6 @@
   <project path="kernel/nothing/sm7635-modules" name="android_kernel_nothing_sm7635-modules" remote="fru" revision="calcite" />
   <project path="kernel/nothing/sm7635-devicetrees" name="android_kernel_nothing_sm7635-devicetrees" remote="fru" revision="calcite" />
   <project path="vendor/nothing/camera" name="fuzailmansuri/vendor_nothing_camera" remote="github" revision="calcite-13000" />
-  <project path="hardware/dolby" name="fuzailmansuri/hardware_dolby" remote="github" revision="yaap" />
+  <project path="hardware/dolby" name="fuzailmansuri/hardware_dolby" remote="github" revision="seventeen-clean" />
 
 </manifest>
